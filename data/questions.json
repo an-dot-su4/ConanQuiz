@@ -1,19 +1,19 @@
 {
   "meta": {
     "title": "名探偵コナン クイズ問題データ",
-    "version": "3.6.0",
-    "updated": "2026-09-10",
-    "total": 778,
+    "version": "3.7.0",
+    "updated": "2026-12-02",
+    "total": 789,
     "countsByDifficulty": {
-      "beginner": 88,
-      "intermediate": 262,
-      "advanced": 428
+      "beginner": 89,
+      "intermediate": 266,
+      "advanced": 434
     },
     "countsByCategory": {
       "basics": 13,
       "characters": 259,
       "anime": 65,
-      "movies": 199,
+      "movies": 210,
       "music": 158,
       "organization": 45,
       "gadgets": 32,
@@ -75,11 +75,11 @@
     ],
     "countsByKnowledge": {
       "story": 334,
-      "production": 444
+      "production": 455
     },
     "countsByConfidence": {
       "A": 220,
-      "B": 553,
+      "B": 564,
       "C": 5
     }
   },
@@ -18714,6 +18714,272 @@
       "sources": [
         "https://ja.wikipedia.org/wiki/名探偵コナン",
         "https://www.animatetimes.com/news/details.php?id=1745319240"
+      ]
+    },
+    {
+      "id": "conan-779",
+      "difficulty": "beginner",
+      "difficultyLabel": "初級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "2027年に公開予定の劇場版第30作のタイトルは？",
+      "choices": [
+        "隻眼の残像",
+        "ハイウェイの堕天使",
+        "ふたりの名探偵",
+        "100万ドルの五稜星"
+      ],
+      "answerIndex": 2,
+      "answer": "ふたりの名探偵",
+      "explanation": "『名探偵コナン ふたりの名探偵（シャーロック）』。2026年12月2日に発表された。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ]
+    },
+    {
+      "id": "conan-780",
+      "difficulty": "intermediate",
+      "difficultyLabel": "中級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "劇場版第30作『ふたりの名探偵』。この「名探偵」に振られた読みは？",
+      "choices": [
+        "ダブルディテクティブ",
+        "ホームズ",
+        "ツインズ",
+        "シャーロック"
+      ],
+      "answerIndex": 3,
+      "answer": "シャーロック",
+      "explanation": "『ふたりの名探偵（シャーロック）』。「名探偵」に「シャーロック」の読みが振られている。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ]
+    },
+    {
+      "id": "conan-781",
+      "difficulty": "intermediate",
+      "difficultyLabel": "中級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "劇場版第30作『ふたりの名探偵』の公開予定日は？",
+      "choices": [
+        "2027年4月16日",
+        "2027年4月9日",
+        "2027年4月23日",
+        "2027年3月19日"
+      ],
+      "answerIndex": 0,
+      "answer": "2027年4月16日",
+      "explanation": "2027年4月16日（金）全国公開予定。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ],
+      "volatile": true,
+      "asOf": "2026-12-02"
+    },
+    {
+      "id": "conan-782",
+      "difficulty": "intermediate",
+      "difficultyLabel": "中級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "劇場版第30作『ふたりの名探偵』の監督は？",
+      "choices": [
+        "蓮井隆弘",
+        "立川譲",
+        "山本泰一郎",
+        "静野孔文"
+      ],
+      "answerIndex": 1,
+      "answer": "立川譲",
+      "explanation": "立川譲。第22作『ゼロの執行人』『黒鉄の魚影』に続く登板。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ]
+    },
+    {
+      "id": "conan-783",
+      "difficulty": "intermediate",
+      "difficultyLabel": "中級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "劇場版第30作『ふたりの名探偵』の脚本を担当するのは？",
+      "choices": [
+        "櫻井武晴",
+        "大倉崇裕",
+        "立川譲",
+        "古内一成"
+      ],
+      "answerIndex": 2,
+      "answer": "立川譲",
+      "explanation": "監督の立川譲が脚本も担当する。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ]
+    },
+    {
+      "id": "conan-784",
+      "difficulty": "advanced",
+      "difficultyLabel": "上級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "劇場版シリーズで初めて監督と脚本を兼任するのは？",
+      "choices": [
+        "こだま兼嗣",
+        "櫻井武晴",
+        "永岡智佳",
+        "立川譲"
+      ],
+      "answerIndex": 3,
+      "answer": "立川譲",
+      "explanation": "第30作『ふたりの名探偵』で、立川譲が劇場版シリーズ初の監督・脚本兼任となる。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ]
+    },
+    {
+      "id": "conan-785",
+      "difficulty": "advanced",
+      "difficultyLabel": "上級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "劇場版第30作『ふたりの名探偵』の音楽を担当するのは？",
+      "choices": [
+        "菅野祐悟",
+        "大野克夫",
+        "池頼広",
+        "岩崎琢"
+      ],
+      "answerIndex": 0,
+      "answer": "菅野祐悟",
+      "explanation": "菅野祐悟が音楽を手掛ける。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ]
+    },
+    {
+      "id": "conan-786",
+      "difficulty": "advanced",
+      "difficultyLabel": "上級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "劇場版第30作のティザービジュアルで、コナンと新一がしている装いは？",
+      "choices": [
+        "タキシード",
+        "ホームズルック",
+        "学生服",
+        "探偵団の制服"
+      ],
+      "answerIndex": 1,
+      "answer": "ホームズルック",
+      "explanation": "青山剛昌の描き下ろしで、ホームズルックのコナンと新一が並んで描かれている。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ]
+    },
+    {
+      "id": "conan-787",
+      "difficulty": "advanced",
+      "difficultyLabel": "上級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "ティザービジュアルにコナンと新一が一緒に描かれるのは、どの劇場版以来？",
+      "choices": [
+        "第10作『探偵たちの鎮魂歌』",
+        "第20作『純黒の悪夢』",
+        "第13作『漆黒の追跡者』",
+        "第26作『黒鉄の魚影』"
+      ],
+      "answerIndex": 2,
+      "answer": "第13作『漆黒の追跡者』",
+      "explanation": "2009年公開の第13作『漆黒の追跡者（チェイサー）』以来となる。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ]
+    },
+    {
+      "id": "conan-788",
+      "difficulty": "advanced",
+      "difficultyLabel": "上級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "劇場版第30作に合わせて始動した、参加体験型の大型プロモーションの名称は？",
+      "choices": [
+        "DETECTIVE PROJECT",
+        "MYSTERY GATE",
+        "CONAN 30 QUEST",
+        "SHERLOCK PROJECT"
+      ],
+      "answerIndex": 3,
+      "answer": "SHERLOCK PROJECT",
+      "explanation": "ファン一人一人が「名探偵（シャーロック）」として謎に挑む参加体験型プロモーション。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
+      ]
+    },
+    {
+      "id": "conan-789",
+      "difficulty": "advanced",
+      "difficultyLabel": "上級",
+      "category": "movies",
+      "categoryLabel": "劇場版",
+      "knowledge": "production",
+      "knowledgeLabel": "制作",
+      "question": "劇場版第30作のプロモーションで「ミステリーアンバサダー」に就任したのは？",
+      "choices": [
+        "QuizKnockのふくらP",
+        "QuizKnockの伊沢拓司",
+        "東大王の鈴木光",
+        "松丸亮吾"
+      ],
+      "answerIndex": 0,
+      "answer": "QuizKnockのふくらP",
+      "explanation": "クイズ集団QuizKnockのふくらPがミステリーアンバサダーに就任した。",
+      "confidence": "B",
+      "sources": [
+        "https://animeanime.jp/article/2026/12/02/105269.html",
+        "https://mantan-web.jp/article/20261202dog00m200000000a.html"
       ]
     }
   ]
